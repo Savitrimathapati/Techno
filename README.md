@@ -1,16 +1,20 @@
 # 👋 Hello, I'm Savitri!
- ### 📊 Aspiring Data Analyst Intern
+ ### 📊I am an aspiring Software Engineer currently upskilling through the intensive **StringStack** developer program. I love breaking down complex problems and turning ideas into clean, functional code. 
+ 
 
 - 👩‍🎓 **Education:** Completed Bachelor of Computer Application(BCA) in 2023.
-- 🧠 **Interests:** Interested in Data Analysis, working with data and finding insights.
+- 🧠 **Interests:** Interested in  Data Structures, Algorithms, and System Design.
 - 📫 **How to reach me:** -mathapatisavitri2@gmail.com  |  https://www.linkedin.com/in/savitri-mathapati-483b633a4
 
 
 ## 🛠 Tech Stack
 - **Python**
-- **Django**
-- **SQL**
-- **Data Analysis Concepts**
+- **Java**
+- **C++**
+- **Data Structure**
+- **JavaScript**
+- **HTML**
+- **CSS**
 
 ## 🚀 Key Projects
  ### **Heart Disease Prediction using Machine Learning**:
